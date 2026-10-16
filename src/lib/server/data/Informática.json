@@ -543,7 +543,7 @@
 			},
 			{
 				"code": "72.18",
-				"parent": [],
+				"parent": ["72.34"],
 				"name": "Funcional",
 				"formal": "Programación Funcional",
 				"credits": 4
@@ -798,10 +798,11 @@
 			},
 			{
 				"code": "72.79",
-				"parent": ["72.27"],
+				"parent": [],
 				"name": "Sistemas Multiagente I",
 				"formal": "Sistemas Multiagente I",
-				"credits": 3
+				"credits": 3,
+				"requires": 144
 			},
 			{
 				"code": "72.80",
@@ -949,11 +950,25 @@
 				"credits": 1
 			},
 			{
+				"code": "73.24",
+				"parent": ["72.34"],
+				"name": "Diseño de Runtimes Concurrentes",
+				"formal": "Diseño de Runtimes Concurrentes",
+				"credits": 1
+			},
+			{
 				"code": "73.30",
 				"parent": ["72.38"],
 				"name": "DPS",
 				"formal": "Desarrollo profesional de software: del código al producto",
 				"credits": 3
+			},
+			{
+				"code": "73.31",
+				"parent": ["72.35", "72.38"],
+				"name": "Spec-Driven Development",
+				"formal": "Spec-Driven Development",
+				"credits": 1
 			},
 			{
 				"code": "73.40",
@@ -1035,7 +1050,7 @@
 			},
 			{
 				"code": "73.69",
-				"parent": [],
+				"parent": ["72.27"],
 				"name": "LLMs",
 				"formal": "Large Language Models",
 				"credits": 3
@@ -1105,6 +1120,13 @@
 				"formal": "Visión por Computadora (Computer Vision)",
 				"credits": 3,
 				"requires": 144
+			},
+			{
+				"code": "74.61",
+				"parent": ["72.27"],
+				"name": "Current AI techniques for scientific discovery",
+				"formal": "Current AI techniques for scientific discovery",
+				"credits": 1
 			},
 			{
 				"code": "81.13",
