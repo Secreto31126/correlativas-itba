@@ -53,6 +53,12 @@
 		"itba": "P"
 	},
 	{
+		"plan": "SE26",
+		"name": "Ingeniería en Sistemas Espaciales",
+		"file": "Sistemas Espaciales.json",
+		"cute": "satelites"
+	},
+	{
 		"plan": "I22",
 		"name": "Ingeniería Industrial",
 		"file": "Industrial.json",
