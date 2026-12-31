@@ -107,7 +107,7 @@ importers:
         version: 8.4.6(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)
       vite-plugin-devtools-json:
         specifier: ^1.1.0
-        version: 1.1.0(vite@8.4.6(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0))
+        version: 1.1.2(vite@8.4.6(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0))
 
 packages:
 
@@ -2443,8 +2443,8 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  uuid@14.0.1:
-    resolution: {integrity: sha512-6ZxzVpzDXDa3bJWaHilVayA+BH/1zmxCJoVgvmqJnid/gPoKHxUrS/aC/T6LGQtNHT+XHG9fXPJB4d+IrU30Ew==}
+  uuid@14.0.3:
+    resolution: {integrity: sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw==}
     hasBin: true
 
   uuid@9.0.1:
@@ -2452,8 +2452,8 @@ packages:
     deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
-  vite-plugin-devtools-json@1.1.0:
-    resolution: {integrity: sha512-Fy9nMgMudGzDtUh1tGL7v0WAH0gsnZcZu2LFr/+1YxvYaJnxgbqRqv4jLU2tn5L9oqSaETHVCdDo9f8mSCQEZQ==}
+  vite-plugin-devtools-json@1.1.2:
+    resolution: {integrity: sha512-C8AdDdRniqUxA1XT2Gqny/j3hGFx5NwlfJPVEvdMVo1qeO/44Ado361sLm3DDwNxPLZnPHQHgeEIMULl7dN9Pw==}
     peerDependencies:
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
@@ -4980,14 +4980,14 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  uuid@14.0.1: {}
+  uuid@14.0.3: {}
 
   uuid@9.0.1:
     optional: true
 
-  vite-plugin-devtools-json@1.1.0(vite@8.4.6(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)):
+  vite-plugin-devtools-json@1.1.2(vite@8.4.6(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)):
     dependencies:
-      uuid: 14.0.1
+      uuid: 14.0.3
       vite: 8.4.6(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)
 
   vite@8.4.6(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0):
