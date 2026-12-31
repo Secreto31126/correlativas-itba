@@ -2,7 +2,7 @@
 	"name": "correlativas-itba",
 	"version": "0.0.1",
 	"private": true,
-	"packageManager": "pnpm@11.21.0",
+	"packageManager": "pnpm@11.29.1",
 	"engines": {
 		"runtime": {
 			"name": "node",
