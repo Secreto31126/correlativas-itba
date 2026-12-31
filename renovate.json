@@ -4,6 +4,7 @@
     "config:recommended",
     "schedule:earlyMondays"
   ],
+  "labels": ["dependencies"],
   "minimumReleaseAge": "3 days",
   "minimumReleaseAgeBehaviour": "timestamp-required"
 }
