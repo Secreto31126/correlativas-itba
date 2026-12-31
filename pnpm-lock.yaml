@@ -77,13 +77,13 @@ importers:
         version: 17.11.0
       prettier:
         specifier: ^3.9.6
-        version: 3.9.6
+        version: 3.10.3
       prettier-plugin-svelte:
         specifier: ^4.1.1
-        version: 4.1.1(prettier@3.9.6)(svelte@5.56.9(@typescript-eslint/types@8.79.0))
+        version: 4.1.1(prettier@3.10.3)(svelte@5.56.9(@typescript-eslint/types@8.79.0))
       prettier-plugin-tailwindcss:
         specifier: ^0.8.1
-        version: 0.8.1(prettier-plugin-svelte@4.1.1(prettier@3.9.6)(svelte@5.56.9(@typescript-eslint/types@8.79.0)))(prettier@3.9.6)
+        version: 0.8.1(prettier-plugin-svelte@4.1.1(prettier@3.10.3)(svelte@5.56.9(@typescript-eslint/types@8.79.0)))(prettier@3.10.3)
       svelte:
         specifier: ^5.56.9
         version: 5.56.9(@typescript-eslint/types@8.79.0)
@@ -2244,8 +2244,8 @@ packages:
       prettier-plugin-svelte:
         optional: true
 
-  prettier@3.9.6:
-    resolution: {integrity: sha512-OpN0zzVdiaiAhxpuuj5efpIS4sY9j7bY6uR5mnj5yPzGkdkjNKSJeUThPb60Jw29QuAZgA4o+/iB49kFiaBX6g==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -4716,18 +4716,18 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-svelte@4.1.1(prettier@3.9.6)(svelte@5.56.9(@typescript-eslint/types@8.79.0)):
+  prettier-plugin-svelte@4.1.1(prettier@3.10.3)(svelte@5.56.9(@typescript-eslint/types@8.79.0)):
     dependencies:
-      prettier: 3.9.6
+      prettier: 3.10.3
       svelte: 5.56.9(@typescript-eslint/types@8.79.0)
 
-  prettier-plugin-tailwindcss@0.8.1(prettier-plugin-svelte@4.1.1(prettier@3.9.6)(svelte@5.56.9(@typescript-eslint/types@8.79.0)))(prettier@3.9.6):
+  prettier-plugin-tailwindcss@0.8.1(prettier-plugin-svelte@4.1.1(prettier@3.10.3)(svelte@5.56.9(@typescript-eslint/types@8.79.0)))(prettier@3.10.3):
     dependencies:
-      prettier: 3.9.6
+      prettier: 3.10.3
     optionalDependencies:
-      prettier-plugin-svelte: 4.1.1(prettier@3.9.6)(svelte@5.56.9(@typescript-eslint/types@8.79.0))
+      prettier-plugin-svelte: 4.1.1(prettier@3.10.3)(svelte@5.56.9(@typescript-eslint/types@8.79.0))
 
-  prettier@3.9.6: {}
+  prettier@3.10.3: {}
 
   proto3-json-serializer@3.0.4:
     dependencies:
