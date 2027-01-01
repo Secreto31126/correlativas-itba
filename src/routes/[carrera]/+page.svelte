@@ -96,7 +96,13 @@
 						hide: true
 					}),
 					s: all_subjects.find((e) => e.codec === target.id)!,
-					v: false
+					v: false,
+					r: false,
+					remove() {
+						if (this.r) return;
+						this.l.remove();
+						this.r = true;
+					}
 				});
 			});
 		});
@@ -107,7 +113,7 @@
 	function destroyLines() {
 		Object.values(lines ?? {})
 			.flat()
-			.forEach(({ l }) => l.remove());
+			.forEach((l) => l.remove());
 		return destroyLines;
 	}
 
