@@ -1,10 +1,10 @@
 import { inject } from '@vercel/analytics';
-import { dev, browser } from '$app/environment';
-import { initializeFirebase } from '$lib/modules/firebase';
-import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit';
+import { dev, browser } from '$app/env';
+import { initializeFirebase } from '#lib/modules/firebase.ts';
+// import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit';
 
 inject({ mode: dev ? 'development' : 'production' });
-injectSpeedInsights();
+// injectSpeedInsights();
 
 if (browser) {
 	try {

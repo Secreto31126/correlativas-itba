@@ -6,7 +6,9 @@ import css from '@eslint/css';
 import svelte from 'eslint-plugin-svelte';
 import prettier from 'eslint-config-prettier';
 
-import svelteConfig from './svelte.config.js';
+import { loadConfig } from '@sveltejs/load-config';
+
+const svelteConfig = (await loadConfig('./', { traverse: false }))?.config;
 
 import { defineConfig, globalIgnores, includeIgnoreFile } from 'eslint/config';
 import { fileURLToPath } from 'node:url';

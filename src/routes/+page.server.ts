@@ -1,9 +1,9 @@
 import type { PageServerLoad } from './$types';
 
-import { UserData } from '$lib/types/documents';
+import { UserData } from '#lib/types/documents.ts';
 
-import Careers from '$lib/server/data/index.json';
-import { createDocument, getDocuments } from '$lib/server/modules/firebase';
+import Careers from '#lib/server/data/index.json';
+import { createDocument, getDocuments } from '#lib/server/modules/firebase.ts';
 
 export const load = (async ({ locals }) => {
 	let user_data: UserData | null = null;

@@ -1,12 +1,12 @@
 import type { PageServerLoad } from './$types';
-import type { FilledSubject, CareerData } from '$lib/types/subjects';
+import type { FilledSubject, CareerData } from '#lib/types/subjects.ts';
 
-import { UserData } from '$lib/types/documents';
+import { UserData } from '#lib/types/documents.ts';
 
 import { error } from '@sveltejs/kit';
-import { codify } from '$lib/modules/codes';
-import Careers from '$lib/server/data/index.json';
-import { createDocument, getDocuments } from '$lib/server/modules/firebase';
+import { codify } from '#lib/modules/codes.ts';
+import Careers from '#lib/server/data/index.json';
+import { createDocument, getDocuments } from '#lib/server/modules/firebase.ts';
 
 export const load = (async ({ params, locals }) => {
 	// #region Career Content
@@ -36,7 +36,7 @@ export const load = (async ({ params, locals }) => {
 
 	let data: CareerData;
 	try {
-		const files = import.meta.glob<CareerData>('$lib/server/data/*.json');
+		const files = import.meta.glob<CareerData>('#lib/server/data/*.json');
 		const path = Object.keys(files).find((e) => e.endsWith(filename)) ?? 'LOL no.';
 
 		data = await files[path]();

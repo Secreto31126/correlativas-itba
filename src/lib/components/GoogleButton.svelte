@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { signInWith } from '$lib/modules/firebase';
+	import { signInWith } from '#lib/modules/firebase.ts';
 
 	interface Props {
 		ping: boolean;
@@ -12,8 +12,9 @@
 </script>
 
 {#if logged}
-	<a href={resolve('/account')} class="relative h-full">
+	<a href={resolve('account')} class="relative h-full">
 		<img src={picture} alt="Your Account" class="aspect-square h-full rounded-full" />
+
 		{#if ping}
 			<span class="absolute top-0 right-0 flex h-3 w-3">
 				<span

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import '../app.css';
 
-	import { getTheme } from '$lib/stores/theme.svelte';
+	import { getTheme } from '#lib/stores/theme.svelte.ts';
 	import { onMount } from 'svelte';
 
 	import type { LayoutProps } from './$types';

@@ -1,4 +1,3 @@
-import { text } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 
 export const POST: RequestHandler = async ({ request, cookies }) => {
@@ -13,5 +12,5 @@ export const POST: RequestHandler = async ({ request, cookies }) => {
 		cookies.delete('token', { path: '/' });
 	}
 
-	return text('Ok', { status: 200 });
+	return new Response('Ok', { status: 200 });
 };

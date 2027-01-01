@@ -1,9 +1,9 @@
 import { error, redirect } from '@sveltejs/kit';
-import { getDocuments } from '$lib/server/modules/firebase';
+import { getDocuments } from '#lib/server/modules/firebase.ts';
 
 import type { PageServerLoad } from './$types';
 
-import { UserData } from '$lib/types/documents';
+import { UserData } from '#lib/types/documents.ts';
 
 export const load = (async ({ locals }) => {
 	if (!locals.userSession) redirect(304, '/');

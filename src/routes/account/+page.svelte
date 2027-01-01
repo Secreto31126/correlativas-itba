@@ -4,8 +4,13 @@
 	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
 	import { redirect } from '@sveltejs/kit';
-	import { UserData } from '$lib/types/documents';
-	import { deleteDocument, getDocumentStore, saveDocument, signOut } from '$lib/modules/firebase';
+	import { UserData } from '#lib/types/documents.ts';
+	import {
+		deleteDocument,
+		getDocumentStore,
+		saveDocument,
+		signOut
+	} from '#lib/modules/firebase.ts';
 
 	type Options = keyof (typeof db)['options'];
 

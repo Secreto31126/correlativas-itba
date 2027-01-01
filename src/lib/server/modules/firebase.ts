@@ -2,9 +2,9 @@ import { getApp, initializeApp, cert, type App } from 'firebase-admin';
 import { getFirestore } from 'firebase-admin/firestore';
 import { getAuth } from 'firebase-admin/auth';
 
-import { FIREBASE_SERVER_CONFIG } from '$env/static/private';
+import { FIREBASE_SERVER_CONFIG } from '$app/env/private';
 
-import type { Document } from '$lib/types/documents';
+import type { Document } from '#lib/types/documents.ts';
 import type { BaseAuth } from 'firebase-admin/auth';
 
 function initializeFirebase() {
