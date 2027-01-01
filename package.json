@@ -54,7 +54,7 @@
 		"@vercel/analytics": "2.0.1",
 		"@vercel/speed-insights": "2.1.1",
 		"canvas-confetti": "1.9.4",
-		"firebase": "12.19.0",
+		"firebase": "13.5.1",
 		"firebase-admin": "14.7.0",
 		"interactjs": "1.10.29",
 		"leader-line": "1.0.8"
