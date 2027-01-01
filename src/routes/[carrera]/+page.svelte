@@ -102,7 +102,7 @@
 						if (this.r) return;
 						this.l.remove();
 						this.r = true;
-					},
+					}
 				});
 			});
 		});
