@@ -190,10 +190,10 @@ importers:
     dependencies:
       '@vercel/analytics':
         specifier: 2.0.1
-        version: 2.0.1(@sveltejs/kit@3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))
+        version: 2.0.1(@sveltejs/kit@3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))
       '@vercel/speed-insights':
         specifier: 2.1.1
-        version: 2.1.1(@sveltejs/kit@3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))
+        version: 2.1.1(@sveltejs/kit@3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))
       canvas-confetti:
         specifier: 1.9.4
         version: 1.9.4
@@ -220,11 +220,11 @@ importers:
         specifier: 2.1.2
         version: 2.1.2
       '@sveltejs/adapter-vercel':
-        specifier: 7.0.5
-        version: 7.0.5(@sveltejs/kit@3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))
+        specifier: 7.0.6
+        version: 7.0.6(@sveltejs/kit@3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))
       '@sveltejs/kit':
-        specifier: 3.7.0
-        version: 3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0))
+        specifier: 3.7.1
+        version: 3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0))
       '@sveltejs/load-config':
         specifier: 0.2.4
         version: 0.2.4
@@ -247,11 +247,11 @@ importers:
         specifier: 10.17.0
         version: 10.17.0(jiti@2.7.0)
       eslint-config-prettier:
-        specifier: 10.2.0
-        version: 10.2.0(eslint@10.17.0(jiti@2.7.0))
+        specifier: 10.3.0
+        version: 10.3.0(eslint@10.17.0(jiti@2.7.0))
       eslint-plugin-svelte:
-        specifier: 3.24.1
-        version: 3.24.1(eslint@10.17.0(jiti@2.7.0))(svelte@5.64.0(@typescript-eslint/types@8.79.0))
+        specifier: 3.26.0
+        version: 3.26.0(eslint@10.17.0(jiti@2.7.0))(svelte@5.64.0(@typescript-eslint/types@8.79.0))
       globals:
         specifier: 17.15.1
         version: 17.15.1
@@ -980,13 +980,13 @@ packages:
     peerDependencies:
       acorn: ^8.9.0
 
-  '@sveltejs/adapter-vercel@7.0.5':
-    resolution: {integrity: sha512-k9SvvLjksmBcBct++y0lO2sHTtSnrDLKpTR31asmWASIyxy4CRQDnYtbqKU6KdI4//shERaTWFCmm2jG+KToYg==}
+  '@sveltejs/adapter-vercel@7.0.6':
+    resolution: {integrity: sha512-PbE9h9XfnfEd4LJVVNunS8H19z+VhgrYJp2l0JaZh9JuPIQFFFNFzHuD49Uv32jCP9VxDdmV8lA89n2hLFwmRQ==}
     peerDependencies:
       '@sveltejs/kit': ^3.0.0-next.0
 
-  '@sveltejs/kit@3.7.0':
-    resolution: {integrity: sha512-b7RdZz/kVnJNUv1RmX1T1hCaiz9nZ0COPhIHmWS7RFTWhRJ0fV9QnqRU3pv+F65bO6fOhE8IRoBE0/8TazMdAg==}
+  '@sveltejs/kit@3.7.1':
+    resolution: {integrity: sha512-qsGHlsIBg9Z2i7ORjuv8irgNZxECb9xtecJKTNyR2WyxlnFwMChlkLKFnjfalsoZvrFs3kJ/+ZDcX4wV1wTQ+Q==}
     engines: {node: '>=22.17'}
     hasBin: true
     peerDependencies:
@@ -1415,14 +1415,14 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-prettier@10.2.0:
-    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
+  eslint-config-prettier@10.3.0:
+    resolution: {integrity: sha512-eJ3JpQvSw06A4l9S+W+XrOV7ZvDRACHJHibU232CvdU++1dZ5LlbSwi6zbsajrloLpF8TX4uxCTIskIRVeKClQ==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
 
-  eslint-plugin-svelte@3.24.1:
-    resolution: {integrity: sha512-XYzp318u8UkDH4ZdRkdSomOYnwMTeJP2Zw9u6DuBj3mViFZD8zS+mhfTYq34plm3SH9eF7ZaiYJfQYq2xMhPHg==}
+  eslint-plugin-svelte@3.26.0:
+    resolution: {integrity: sha512-6qftJH6E776MA80Dqkbxcbg1nE8mn/YqIzEJhM+204NxgQe3sVKSwghCUczLcDM8BMBlX0XNnq6tNFLd5KX8mA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.1 || ^9.0.0 || ^10.0.0
@@ -3180,16 +3180,16 @@ snapshots:
     dependencies:
       acorn: 8.19.2
 
-  '@sveltejs/adapter-vercel@7.0.5(@sveltejs/kit@3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))':
+  '@sveltejs/adapter-vercel@7.0.6(@sveltejs/kit@3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))':
     dependencies:
-      '@sveltejs/kit': 3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0))
+      '@sveltejs/kit': 3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0))
       '@vercel/nft': 1.11.23
     transitivePeerDependencies:
       - encoding
       - rollup
       - supports-color
 
-  '@sveltejs/kit@3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0))':
+  '@sveltejs/kit@3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rolldown/pluginutils': 1.1.2
@@ -3398,9 +3398,9 @@ snapshots:
       '@typescript-eslint/types': 8.79.0
       eslint-visitor-keys: 5.0.1
 
-  '@vercel/analytics@2.0.1(@sveltejs/kit@3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))':
+  '@vercel/analytics@2.0.1(@sveltejs/kit@3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))':
     optionalDependencies:
-      '@sveltejs/kit': 3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0))
+      '@sveltejs/kit': 3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0))
       svelte: 5.64.0(@typescript-eslint/types@8.79.0)
 
   '@vercel/nft@1.11.23':
@@ -3422,9 +3422,9 @@ snapshots:
       - rollup
       - supports-color
 
-  '@vercel/speed-insights@2.1.1(@sveltejs/kit@3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))':
+  '@vercel/speed-insights@2.1.1(@sveltejs/kit@3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))':
     optionalDependencies:
-      '@sveltejs/kit': 3.7.0(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0))
+      '@sveltejs/kit': 3.7.1(@opentelemetry/api@1.10.0)(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0))
       svelte: 5.64.0(@typescript-eslint/types@8.79.0)
 
   abbrev@3.0.1: {}
@@ -3567,11 +3567,11 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@2.7.0)):
+  eslint-config-prettier@10.3.0(eslint@10.17.0(jiti@2.7.0)):
     dependencies:
       eslint: 10.17.0(jiti@2.7.0)
 
-  eslint-plugin-svelte@3.24.1(eslint@10.17.0(jiti@2.7.0))(svelte@5.64.0(@typescript-eslint/types@8.79.0)):
+  eslint-plugin-svelte@3.26.0(eslint@10.17.0(jiti@2.7.0))(svelte@5.64.0(@typescript-eslint/types@8.79.0)):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(jiti@2.7.0))
       '@jridgewell/sourcemap-codec': 1.6.0
