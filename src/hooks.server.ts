@@ -1,5 +1,5 @@
-import { decodeToken } from '$lib/server/modules/firebase';
-import type { Handle } from '@sveltejs/kit';
+import type { Handle } from '@sveltejs/kit/hooks';
+import { decodeToken } from '#lib/server/modules/firebase.ts';
 
 export const handle: Handle = async ({ event, resolve }) => {
 	const token = event.cookies.get('token') ?? '';

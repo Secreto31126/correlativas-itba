@@ -19,13 +19,13 @@ import {
 } from 'firebase/auth';
 
 import { readable } from 'svelte/store';
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { invalidateAll } from '$app/navigation';
 
 import type { FirebaseApp, FirebaseOptions } from 'firebase/app';
 import type { Firestore } from 'firebase/firestore';
 
-import type { Document, AnyObject } from '$lib/types/documents';
+import type { Document, AnyObject } from '#lib/types/documents.ts';
 
 async function setToken(token: string) {
 	const options = {
