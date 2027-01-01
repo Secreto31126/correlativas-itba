@@ -6,7 +6,7 @@
 	"engines": {
 		"runtime": {
 			"name": "node",
-			"version": "24.19.0",
+			"version": "24.24.0",
 			"onFail": "warn"
 		}
 	},
