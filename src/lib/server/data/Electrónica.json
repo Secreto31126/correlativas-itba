@@ -140,8 +140,8 @@
 		{
 			"code": "92.04",
 			"parent": ["92.02", "92.03"],
-			"name": "Análisis Matemàtico IV",
-			"formal": "Análisis Matemàtico IV",
+			"name": "Análisis Matemático IV",
+			"formal": "Análisis Matemático IV",
 			"semester": 4,
 			"credits": 6
 		},
@@ -212,7 +212,7 @@
 		},
 		{
 			"code": "25.14",
-			"parent": ["25.10", "25.12", "92.07"],
+			"parent": ["25.13", "92.07"],
 			"name": "Teoría de Circuitos 2",
 			"formal": "Teoría de Circuitos 2",
 			"semester": 6,
@@ -228,7 +228,7 @@
 		},
 		{
 			"code": "25.16",
-			"parent": ["25.13"],
+			"parent": ["25.13", "92.07"],
 			"name": "Laboratorio de Electrónica 2",
 			"formal": "Laboratorio de Electrónica 2",
 			"semester": 6,
@@ -259,7 +259,7 @@
 		},
 		{
 			"code": "25.20",
-			"parent": ["25.14", "93.24"],
+			"parent": ["25.14", "25.16"],
 			"name": "Análisis de Señales y Sistemas Digitales",
 			"formal": "Análisis de Señales y Sistemas Digitales",
 			"semester": 7,
@@ -267,23 +267,15 @@
 		},
 		{
 			"code": "25.21",
-			"parent": ["25.15"],
+			"parent": ["25.14", "25.15"],
 			"name": "Electrónica III",
 			"formal": "Electrónica III",
 			"semester": 7,
 			"credits": 4
 		},
 		{
-			"code": "25.22",
-			"parent": ["92.07", "93.43"],
-			"name": "Electromagnetismo",
-			"formal": "Electromagnetismo",
-			"semester": 7,
-			"credits": 4
-		},
-		{
 			"code": "25.23",
-			"parent": ["92.07"],
+			"parent": ["25.10", "92.07"],
 			"name": "Sistemas de Control",
 			"formal": "Sistemas de Control",
 			"semester": 7,
@@ -291,27 +283,36 @@
 		},
 		{
 			"code": "25.24",
-			"parent": ["25.16"],
+			"parent": ["25.14", "25.16"],
 			"name": "Laboratorio de Electrónica 3",
 			"formal": "Laboratorio de Electrónica 3",
 			"semester": 7,
 			"credits": 4
 		},
 		{
-			"code": "11.15",
+			"code": "61.27",
 			"parent": ["93.24"],
-			"name": "Organización Industrial",
-			"formal": "Organización Industrial",
-			"semester": 8,
+			"name": "Análisis de Coyuntura Económica",
+			"formal": "Análisis de Coyuntura Económica",
+			"semester": 7,
 			"credits": 3
 		},
 		{
-			"code": "25.26",
-			"parent": ["25.20", "25.22"],
-			"name": "Transmisión de la Información",
-			"formal": "Transmisión de la Información",
+			"code": "12.83",
+			"parent": [],
+			"name": "Seguridad Ocupacional y Ambiental",
+			"formal": "Seguridad Ocupacional y Ambiental",
 			"semester": 8,
-			"credits": 6
+			"credits": 3,
+			"requires": 120
+		},
+		{
+			"code": "25.22",
+			"parent": ["92.07", "93.43"],
+			"name": "Electromagnetismo",
+			"formal": "Electromagnetismo",
+			"semester": 8,
+			"credits": 4
 		},
 		{
 			"code": "25.27",
@@ -330,21 +331,38 @@
 			"credits": 4
 		},
 		{
-			"code": "61.27",
-			"parent": ["93.24"],
-			"name": "Análisis de Coyuntura Económica",
-			"formal": "Análisis de Coyuntura Económica",
+			"code": "25.31",
+			"parent": [],
+			"name": "Proyectos Electrónicos",
+			"formal": "Proyectos Electrónicos",
 			"semester": 8,
+			"credits": 4,
+			"requires": 144
+		},
+		{
+			"code": "61.31",
+			"parent": [],
+			"name": "Derecho para Ingenieros",
+			"formal": "Derecho para Ingenieros",
+			"semester": 8,
+			"credits": 3,
+			"requires": 144
+		},
+		{
+			"code": "11.15",
+			"parent": ["93.24"],
+			"name": "Organización Industrial",
+			"formal": "Organización Industrial",
+			"semester": 9,
 			"credits": 3
 		},
 		{
-			"code": "12.83",
-			"parent": [],
-			"name": "Seguridad Ocupacional y Ambiental",
-			"formal": "Seguridad Ocupacional y Ambiental",
+			"code": "25.26",
+			"parent": ["25.20", "25.22"],
+			"name": "Transmisión de la Información",
+			"formal": "Transmisión de la Información",
 			"semester": 9,
-			"credits": 3,
-			"requires": 120
+			"credits": 6
 		},
 		{
 			"code": "25.30",
@@ -355,17 +373,8 @@
 			"credits": 4
 		},
 		{
-			"code": "25.31",
-			"parent": [],
-			"name": "Proyectos Electrónicos",
-			"formal": "Proyectos Electrónicos",
-			"semester": 9,
-			"credits": 4,
-			"requires": 168
-		},
-		{
 			"code": "25.32",
-			"parent": [],
+			"parent": ["25.31"],
 			"name": "Proyecto Integrador (anual) (Anual)",
 			"formal": "Proyecto Integrador (anual) (Anual)",
 			"semester": 9,
@@ -377,17 +386,8 @@
 			"parent": ["11.15", "61.27"],
 			"name": "Introducción a las Finanzas",
 			"formal": "Introducción a las Finanzas",
-			"semester": 9,
-			"credits": 3
-		},
-		{
-			"code": "61.31",
-			"parent": [],
-			"name": "Derecho para Ingenieros",
-			"formal": "Derecho para Ingenieros",
 			"semester": 10,
-			"credits": 3,
-			"requires": 144
+			"credits": 3
 		},
 		{
 			"code": "94.52",
@@ -548,6 +548,20 @@
 				"name": "Control Automático",
 				"formal": "Control Automático",
 				"credits": 6
+			},
+			{
+				"code": "23.05",
+				"parent": ["92.07"],
+				"name": "Acústica para Ingenieros",
+				"formal": "Acústica para Ingenieros",
+				"credits": 3
+			},
+			{
+				"code": "23.08",
+				"parent": ["25.23"],
+				"name": "Control Avanzado",
+				"formal": "Control Avanzado",
+				"credits": 3
 			},
 			{
 				"code": "23.10",
@@ -845,12 +859,27 @@
 				"credits": 3
 			},
 			{
+				"code": "33.04",
+				"parent": [],
+				"name": "Astrodinámica y misiones espaciales",
+				"formal": "Astrodinámica y misiones espaciales",
+				"credits": 3,
+				"requires": 144
+			},
+			{
 				"code": "34.99",
 				"parent": [],
 				"name": "Energía Solar Fotovoltaica, aplicaciones terrestres y espaciales",
 				"formal": "Energía Solar Fotovoltaica, aplicaciones terrestres y espaciales",
 				"credits": 1,
 				"requires": 144
+			},
+			{
+				"code": "72.52",
+				"parent": ["25.20"],
+				"name": "Análisis y Tratamiento de Imágenes",
+				"formal": "Análisis y Tratamiento de Imágenes",
+				"credits": 3
 			},
 			{
 				"code": "72.75",
@@ -865,6 +894,13 @@
 				"name": "Análisis de series de tiempo con Inteligencia Artificial",
 				"formal": "Análisis de series de tiempo con Inteligencia Artificial",
 				"credits": 1
+			},
+			{
+				"code": "74.60",
+				"parent": ["72.75"],
+				"name": "Visión por Computadora (Computer Vision)",
+				"formal": "Visión por Computadora (Computer Vision)",
+				"credits": 3
 			},
 			{
 				"code": "81.83",
@@ -901,6 +937,13 @@
 				"formal": "Comunicación Estratégica",
 				"credits": 3,
 				"requires": 96
+			},
+			{
+				"code": "94.78",
+				"parent": ["10.09"],
+				"name": "Gestión de Capital Emprendedor y Venture Capital",
+				"formal": "Gestión de Capital Emprendedor y Venture Capital",
+				"credits": 1
 			}
 		]
 	}
