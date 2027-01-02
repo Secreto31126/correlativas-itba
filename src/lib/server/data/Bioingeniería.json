@@ -131,8 +131,8 @@
 		{
 			"code": "92.04",
 			"parent": ["92.02", "92.03"],
-			"name": "Análisis Matemàtico IV",
-			"formal": "Análisis Matemàtico IV",
+			"name": "Análisis Matemático IV",
+			"formal": "Análisis Matemático IV",
 			"semester": 4,
 			"credits": 6
 		},
@@ -453,7 +453,7 @@
 			},
 			{
 				"code": "16.23",
-				"parent": ["16.14", "16.64"],
+				"parent": ["16.03", "16.64", "23.02"],
 				"name": "Órganos Artificiales",
 				"formal": "Órganos Artificiales",
 				"credits": 6
@@ -874,6 +874,13 @@
 				"credits": 3
 			},
 			{
+				"code": "71.77",
+				"parent": ["71.59"],
+				"name": "Fundamentos de programación y análisis de datos",
+				"formal": "Fundamentos de programación y análisis de datos",
+				"credits": 1
+			},
+			{
 				"code": "71.88",
 				"parent": ["71.59"],
 				"name": "Gestión de Datos",
@@ -950,6 +957,20 @@
 				"formal": "Análisis de datos en neurociencias",
 				"credits": 3,
 				"requires": 144
+			},
+			{
+				"code": "74.60",
+				"parent": ["16.63"],
+				"name": "Visión por Computadora (Computer Vision)",
+				"formal": "Visión por Computadora (Computer Vision)",
+				"credits": 3
+			},
+			{
+				"code": "74.61",
+				"parent": [],
+				"name": "Current AI techniques for scientific discovery",
+				"formal": "Current AI techniques for scientific discovery",
+				"credits": 1
 			},
 			{
 				"code": "81.75",
