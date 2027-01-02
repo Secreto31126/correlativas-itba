@@ -266,6 +266,14 @@
 				"credits": 1
 			},
 			{
+				"code": "74.61",
+				"parent": ["71.22"],
+				"name": "Current AI techniques for scientific discovery",
+				"formal": "Current AI techniques for scientific discovery",
+				"credits": 1,
+				"requires": 96
+			},
+			{
 				"code": "81.17",
 				"parent": ["82.04", "82.05"],
 				"name": "Finanzas y Programación",
@@ -508,6 +516,13 @@
 				"requires": 96
 			},
 			{
+				"code": "61.93",
+				"parent": ["61.12"],
+				"name": "Estrategia Financiera",
+				"formal": "Estrategia Financiera",
+				"credits": 3
+			},
+			{
 				"code": "81.03",
 				"parent": [],
 				"name": "Sistemas de Información",
@@ -625,6 +640,13 @@
 				"formal": "Prácticas Expositivas",
 				"credits": 3,
 				"requires": 96
+			},
+			{
+				"code": "94.78",
+				"parent": ["10.09"],
+				"name": "Gestión de Capital Emprendedor y Venture Capital",
+				"formal": "Gestión de Capital Emprendedor y Venture Capital",
+				"credits": 1
 			}
 		],
 		"Electivas Informática": [
@@ -643,6 +665,13 @@
 				"formal": "Programación web",
 				"credits": 3,
 				"requires": 96
+			},
+			{
+				"code": "71.77",
+				"parent": [],
+				"name": "Fundamentos de programación y análisis de datos",
+				"formal": "Fundamentos de programación y análisis de datos",
+				"credits": 1
 			},
 			{
 				"code": "71.92",
@@ -691,6 +720,13 @@
 				"formal": "Introducción a Blockchain y Criptomonedas",
 				"credits": 3,
 				"requires": 96
+			},
+			{
+				"code": "74.62",
+				"parent": ["71.45", "82.05"],
+				"name": "Inteligencia Artificial aplicada a Ciberseguridad: agentes autónomos y deception",
+				"formal": "Inteligencia Artificial aplicada a Ciberseguridad: agentes autónomos y deception",
+				"credits": 1
 			},
 			{
 				"code": "81.32",
@@ -918,6 +954,13 @@
 				"formal": "Propiedad Intelectual y Nuevas Tecnologías",
 				"credits": 3,
 				"requires": 96
+			},
+			{
+				"code": "94.77",
+				"parent": ["61.87"],
+				"name": "Propiedad Intelectual",
+				"formal": "Propiedad Intelectual",
+				"credits": 1
 			}
 		]
 	}

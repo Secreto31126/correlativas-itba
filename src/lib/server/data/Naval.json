@@ -147,8 +147,8 @@
 		{
 			"code": "92.04",
 			"parent": ["92.02", "92.03"],
-			"name": "Análisis Matemàtico IV",
-			"formal": "Análisis Matemàtico IV",
+			"name": "Análisis Matemático IV",
+			"formal": "Análisis Matemático IV",
 			"semester": 4,
 			"credits": 6
 		},

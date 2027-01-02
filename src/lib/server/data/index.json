@@ -53,7 +53,7 @@
 		"cute": "satelites"
 	},
 	{
-		"plan": "I22",
+		"plan": "I22-Rev26",
 		"name": "Ingeniería Industrial",
 		"file": "Industrial.json",
 		"cute": "industrial",
@@ -161,6 +161,12 @@
 		"name": "Licenciatura en Ciencias del Comportamiento",
 		"file": "Licenciatura Comportamiento.json",
 		"cute": "comportamiento"
+	},
+	{
+		"plan": "LCA26",
+		"name": "Licenciatura en Ciencias Aplicadas",
+		"file": "Licenciatura Ciencias.json",
+		"cute": "aplicadas"
 	},
 	{
 		"plan": "L20",

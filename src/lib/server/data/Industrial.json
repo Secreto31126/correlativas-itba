@@ -10,14 +10,6 @@
 			"credits": 6
 		},
 		{
-			"code": "71.20",
-			"parent": [],
-			"name": "Informática General",
-			"formal": "Informática General",
-			"semester": 1,
-			"credits": 3
-		},
-		{
 			"code": "92.01",
 			"parent": [],
 			"name": "Análisis Matemático I",
@@ -56,14 +48,6 @@
 			"formal": "Sistemas de Representación",
 			"semester": 2,
 			"credits": 3
-		},
-		{
-			"code": "71.88",
-			"parent": ["71.20"],
-			"name": "Gestión de Datos",
-			"formal": "Gestión de Datos",
-			"semester": 2,
-			"credits": 6
 		},
 		{
 			"code": "92.02",
@@ -329,29 +313,94 @@
 		}
 	],
 	"optatives": {
-		"Bloque I Electivas": [
+		"Gestión de Datos (obligatoria)": [
 			{
-				"code": "71.45",
+				"code": "71.78",
 				"parent": ["71.20"],
-				"name": "Estructura de Datos y Programación",
-				"formal": "Estructura de Datos y Programación",
+				"name": "Gestión de Datos",
+				"formal": "Gestión de Datos",
 				"credits": 6
+			},
+			{
+				"code": "71.88",
+				"parent": [],
+				"name": "Gestión de Datos",
+				"formal": "Gestión de Datos",
+				"credits": 6,
+				"requires": 900
 			}
 		],
-		"Bloque II Electivas General": [
+		"Informática General (obligatoria)": [
 			{
-				"code": "10.07",
+				"code": "71.20",
 				"parent": [],
-				"name": "Creatividad",
-				"formal": "Creatividad",
+				"name": "Informática General",
+				"formal": "Informática General",
+				"credits": 3
+			},
+			{
+				"code": "71.55",
+				"parent": [],
+				"name": "Informática General",
+				"formal": "Informática General",
+				"credits": 3,
+				"requires": 900
+			}
+		],
+		"Bloque I - Pensamiento Sistémico y Crítico": [
+			{
+				"code": "11.73",
+				"parent": [],
+				"name": "Teoría de la Decisión",
+				"formal": "Teoría de la Decisión",
 				"credits": 3,
 				"requires": 72
 			},
 			{
-				"code": "10.09",
+				"code": "11.91",
 				"parent": [],
-				"name": "Formación para Emprendedores",
-				"formal": "Formación para Emprendedores",
+				"name": "Metodología de la Investigación",
+				"formal": "Metodología de la Investigación",
+				"credits": 3
+			},
+			{
+				"code": "17.23",
+				"parent": [],
+				"name": "Triple Impacto: Estrategias para el Desarrollo Sostenible",
+				"formal": "Triple Impacto: Estrategias para el Desarrollo Sostenible",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "81.04",
+				"parent": [],
+				"name": "Teoría de Juegos y Estrategia",
+				"formal": "Teoría de Juegos y Estrategia",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "94.62",
+				"parent": [],
+				"name": "Ética en los Negocios",
+				"formal": "Ética en los Negocios",
+				"credits": 3
+			},
+			{
+				"code": "94.63",
+				"parent": [],
+				"name": "Epistemología y Heurística",
+				"formal": "Epistemología y Heurística",
+				"credits": 3,
+				"requires": 72
+			}
+		],
+		"Bloque II - Cadena de Suministro y Excelencia Operativa": [
+			{
+				"code": "10.04",
+				"parent": [],
+				"name": "Plantas Industriales",
+				"formal": "Plantas Industriales",
 				"credits": 3,
 				"requires": 72
 			},
@@ -364,30 +413,6 @@
 				"requires": 72
 			},
 			{
-				"code": "10.16",
-				"parent": ["92.03", "93.36"],
-				"name": "Machine Learning para Negocios",
-				"formal": "Machine Learning para Negocios",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "10.21",
-				"parent": ["11.67"],
-				"name": "Herramientas Avanzadas de la Calidad",
-				"formal": "Herramientas Avanzadas de la Calidad",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "10.22",
-				"parent": ["10.16"],
-				"name": "Machine Learning Avanzada",
-				"formal": "Machine Learning Avanzada",
-				"credits": 3,
-				"requires": 72
-			},
-			{
 				"code": "10.23",
 				"parent": [],
 				"name": "Agroindustria II",
@@ -396,10 +421,18 @@
 				"requires": 145
 			},
 			{
-				"code": "11.39",
+				"code": "11.14",
+				"parent": ["11.16"],
+				"name": "Diseño de Producto",
+				"formal": "Diseño de Producto",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "11.19",
 				"parent": [],
-				"name": "Marketing",
-				"formal": "Marketing",
+				"name": "Prototipado e Impresión 3D",
+				"formal": "Prototipado e Impresión 3D",
 				"credits": 3,
 				"requires": 72
 			},
@@ -420,51 +453,6 @@
 				"requires": 72
 			},
 			{
-				"code": "11.84",
-				"parent": [],
-				"name": "Gestión de Proyectos",
-				"formal": "Gestión de Proyectos",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "11.91",
-				"parent": [],
-				"name": "Metodología de la Investigación",
-				"formal": "Metodología de la Investigación",
-				"credits": 3
-			},
-			{
-				"code": "14.03",
-				"parent": [],
-				"name": "Gestión de la Innovación",
-				"formal": "Gestión de la Innovación",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "14.14",
-				"parent": [],
-				"name": "Introducción a la Consultoría",
-				"formal": "Introducción a la Consultoría",
-				"credits": 1
-			},
-			{
-				"code": "14.37",
-				"parent": [],
-				"name": "Análisis de Encuestas",
-				"formal": "Análisis de Encuestas",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "14.40",
-				"parent": [],
-				"name": "Ingeniería y Cambio Climático",
-				"formal": "Ingeniería y Cambio Climático",
-				"credits": 1
-			},
-			{
 				"code": "14.46",
 				"parent": [],
 				"name": "Lean Manufacturing",
@@ -481,22 +469,6 @@
 				"requires": 72
 			},
 			{
-				"code": "14.67",
-				"parent": [],
-				"name": "Bem1105x Pricing Options with Mathematical Models",
-				"formal": "Bem1105x Pricing Options with Mathematical Models",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "14.72",
-				"parent": [],
-				"name": "Analytics",
-				"formal": "Analytics",
-				"credits": 1,
-				"requires": 72
-			},
-			{
 				"code": "14.77",
 				"parent": [],
 				"name": "Diseño de Producto",
@@ -504,178 +476,11 @@
 				"credits": 1
 			},
 			{
-				"code": "14.97",
-				"parent": [],
-				"name": "Diseño Circular: Sustentabilidad e Innovación en la Cadena de Valor.",
-				"formal": "Diseño Circular: Sustentabilidad e Innovación en la Cadena de Valor.",
-				"credits": 1
-			},
-			{
-				"code": "14.99",
-				"parent": [],
-				"name": "Electric Cars Technology",
-				"formal": "Electric Cars Technology",
-				"credits": 1
-			},
-			{
-				"code": "15.06",
-				"parent": [],
-				"name": "Storytelling aplicado a los negocios",
-				"formal": "Storytelling aplicado a los negocios",
-				"credits": 1
-			},
-			{
-				"code": "15.07",
-				"parent": [],
-				"name": "Conceptos de Minería para Ing. Industriales",
-				"formal": "Conceptos de Minería para Ing. Industriales",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "15.11",
-				"parent": ["11.67"],
-				"name": "Aplicaciones avanzadas de estadística",
-				"formal": "Aplicaciones avanzadas de estadística",
-				"credits": 1
-			},
-			{
-				"code": "15.12",
-				"parent": [],
-				"name": "Análisis Estratégico del Mercado",
-				"formal": "Análisis Estratégico del Mercado",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "15.13",
-				"parent": [],
-				"name": "Innovación en materiales Biobasados",
-				"formal": "Innovación en materiales Biobasados",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "15.14",
-				"parent": [],
-				"name": "Proyecto I",
-				"formal": "Proyecto I",
-				"credits": 3
-			},
-			{
 				"code": "15.16",
 				"parent": ["11.20"],
 				"name": "Supply Chain leadership",
 				"formal": "Supply Chain leadership",
 				"credits": 1
-			},
-			{
-				"code": "15.61",
-				"parent": [],
-				"name": "Mecánica de Fluidos Computacional",
-				"formal": "Mecánica de Fluidos Computacional",
-				"credits": 3
-			},
-			{
-				"code": "15.62",
-				"parent": [],
-				"name": "Ciclos reales en motores de combustión interna",
-				"formal": "Ciclos reales en motores de combustión interna",
-				"credits": 3
-			},
-			{
-				"code": "15.63",
-				"parent": [],
-				"name": "Deformación y fractura de materiales",
-				"formal": "Deformación y fractura de materiales",
-				"credits": 3
-			},
-			{
-				"code": "15.69",
-				"parent": [],
-				"name": "Factibilidad de proyectos Data Driven",
-				"formal": "Factibilidad de proyectos Data Driven",
-				"credits": 3,
-				"requires": 145
-			},
-			{
-				"code": "15.70",
-				"parent": [],
-				"name": "Service Design",
-				"formal": "Service Design",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "15.71",
-				"parent": [],
-				"name": "Introducción a la realidad virtual",
-				"formal": "Introducción a la realidad virtual",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "15.72",
-				"parent": [],
-				"name": "Growth Hacking",
-				"formal": "Growth Hacking",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "15.75",
-				"parent": [],
-				"name": "Filosofía",
-				"formal": "Filosofía",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "15.76",
-				"parent": [],
-				"name": "Prácticas Expositivas",
-				"formal": "Prácticas Expositivas",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "15.77",
-				"parent": [],
-				"name": "Química Inorgánica",
-				"formal": "Química Inorgánica",
-				"credits": 6
-			},
-			{
-				"code": "15.80",
-				"parent": [],
-				"name": "Seminario Internacional I",
-				"formal": "Seminario Internacional I",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "15.81",
-				"parent": [],
-				"name": "Seminario Internacional II",
-				"formal": "Seminario Internacional II",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "15.82",
-				"parent": [],
-				"name": "Seminario Internacional III",
-				"formal": "Seminario Internacional III",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "15.83",
-				"parent": [],
-				"name": "Seminario Internacional IV",
-				"formal": "Seminario Internacional IV",
-				"credits": 2,
-				"requires": 72
 			},
 			{
 				"code": "15.84",
@@ -714,25 +519,10 @@
 				"credits": 3
 			},
 			{
-				"code": "16.04",
-				"parent": [],
-				"name": "Neurociencias y Desarrollo Productivo",
-				"formal": "Neurociencias y Desarrollo Productivo",
-				"credits": 3,
-				"requires": 72
-			},
-			{
 				"code": "21.44",
 				"parent": [],
 				"name": "Instalaciones Eléctricas",
 				"formal": "Instalaciones Eléctricas",
-				"credits": 3
-			},
-			{
-				"code": "23.15",
-				"parent": ["71.20", "71.45"],
-				"name": "Realidad Virtual",
-				"formal": "Realidad Virtual",
 				"credits": 3
 			},
 			{
@@ -741,89 +531,6 @@
 				"name": "Procesos de Manufactura I",
 				"formal": "Procesos de Manufactura I",
 				"credits": 3
-			},
-			{
-				"code": "47.73",
-				"parent": [],
-				"name": "Operaciones Offshore",
-				"formal": "Operaciones Offshore",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "48.02",
-				"parent": [],
-				"name": "AI: Data Management Course & Digital Transformation",
-				"formal": "AI: Data Management Course & Digital Transformation",
-				"credits": 1
-			},
-			{
-				"code": "48.04",
-				"parent": ["61.28"],
-				"name": "El Gas Natural Licuado",
-				"formal": "El Gas Natural Licuado",
-				"credits": 3
-			},
-			{
-				"code": "48.05",
-				"parent": ["61.28"],
-				"name": "La Cadena de valor del Gas Natural",
-				"formal": "La Cadena de valor del Gas Natural",
-				"credits": 3
-			},
-			{
-				"code": "61.11",
-				"parent": ["61.31"],
-				"name": "Derecho Laboral y Seguridad Social en la Empresa",
-				"formal": "Derecho Laboral y Seguridad Social en la Empresa",
-				"credits": 1
-			},
-			{
-				"code": "61.34",
-				"parent": ["61.50"],
-				"name": "Valuación de Empresas",
-				"formal": "Valuación de Empresas",
-				"credits": 1
-			},
-			{
-				"code": "71.22",
-				"parent": [],
-				"name": "Sistemas de Inteligencia Artificial",
-				"formal": "Sistemas de Inteligencia Artificial",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "81.04",
-				"parent": [],
-				"name": "Teoría de Juegos y Estrategia",
-				"formal": "Teoría de Juegos y Estrategia",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "81.21",
-				"parent": [],
-				"name": "Gestión de Ventas",
-				"formal": "Gestión de Ventas",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "81.51",
-				"parent": [],
-				"name": "Gestión de Empresas Familiares",
-				"formal": "Gestión de Empresas Familiares",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "81.53",
-				"parent": [],
-				"name": "Negocios en Internet",
-				"formal": "Negocios en Internet",
-				"credits": 3,
-				"requires": 72
 			},
 			{
 				"code": "81.59",
@@ -840,102 +547,9 @@
 				"formal": "Logística Internacional",
 				"credits": 3,
 				"requires": 72
-			},
-			{
-				"code": "81.73",
-				"parent": [],
-				"name": "Introducción a la IOT",
-				"formal": "Introducción a la IOT",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "81.74",
-				"parent": [],
-				"name": "Introducción a la realidad aumentada",
-				"formal": "Introducción a la realidad aumentada",
-				"credits": 1,
-				"requires": 72
-			},
-			{
-				"code": "81.94",
-				"parent": [],
-				"name": "Experiencia Inmersiva de Innovación Tecnológica",
-				"formal": "Experiencia Inmersiva de Innovación Tecnológica",
-				"credits": 1
-			},
-			{
-				"code": "82.07",
-				"parent": [],
-				"name": "Blockchain (Moneda digital descentralizada)",
-				"formal": "Blockchain (Moneda digital descentralizada)",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "82.08",
-				"parent": [],
-				"name": "Cloud Computing",
-				"formal": "Cloud Computing",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "82.17",
-				"parent": ["11.67"],
-				"name": "Análisis Multivariado",
-				"formal": "Análisis Multivariado",
-				"credits": 3,
-				"requires": 96
-			},
-			{
-				"code": "92.99",
-				"parent": [],
-				"name": "Complementos de Análisis Matemático IV",
-				"formal": "Complementos de Análisis Matemático IV",
-				"credits": 2
-			},
-			{
-				"code": "94.13",
-				"parent": [],
-				"name": "Gestión de Organizaciones Sociales",
-				"formal": "Gestión de Organizaciones Sociales",
-				"credits": 6,
-				"requires": 72
-			},
-			{
-				"code": "94.19",
-				"parent": ["94.33"],
-				"name": "Comportamiento Organizacional",
-				"formal": "Comportamiento Organizacional",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "94.27",
-				"parent": [],
-				"name": "Administración de Recursos Humanos",
-				"formal": "Administración de Recursos Humanos",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "94.40",
-				"parent": [],
-				"name": "Estructura de las Organizaciones",
-				"formal": "Estructura de las Organizaciones",
-				"credits": 3
-			},
-			{
-				"code": "94.42",
-				"parent": [],
-				"name": "Comunicación Estratégica",
-				"formal": "Comunicación Estratégica",
-				"credits": 3,
-				"requires": 72
 			}
 		],
-		"Bloque III Electivas Gestión": [
+		"Bloque III - Estrategia, Finanzas y Economía de la Empresa": [
 			{
 				"code": "11.46",
 				"parent": [],
@@ -945,48 +559,45 @@
 				"requires": 72
 			},
 			{
-				"code": "11.73",
+				"code": "61.04",
 				"parent": [],
-				"name": "Teoría de la Decisión",
-				"formal": "Teoría de la Decisión",
+				"name": "Sistema Monetario y Financiero en Argentina",
+				"formal": "Sistema Monetario y Financiero en Argentina",
 				"credits": 3,
-				"requires": 72
-			}
-		],
-		"Bloque IV Electivas Tics": [
-			{
-				"code": "15.65",
-				"parent": [],
-				"name": "Derecho digital",
-				"formal": "Derecho digital",
-				"credits": 1,
-				"requires": 72
+				"requires": 900
 			},
 			{
-				"code": "15.67",
-				"parent": [],
-				"name": "Programación web",
-				"formal": "Programación web",
+				"code": "61.30",
+				"parent": ["11.67"],
+				"name": "Econometría Aplicada",
+				"formal": "Econometría Aplicada",
 				"credits": 3,
 				"requires": 72
 			},
 			{
-				"code": "15.68",
+				"code": "61.34",
+				"parent": ["61.50"],
+				"name": "Valuación de Empresas",
+				"formal": "Valuación de Empresas",
+				"credits": 1
+			},
+			{
+				"code": "61.50",
 				"parent": [],
-				"name": "Programación Básica",
-				"formal": "Programación Básica",
+				"name": "Finanzas de la Empresa",
+				"formal": "Finanzas de la Empresa",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "61.93",
+				"parent": ["61.09"],
+				"name": "Estrategia Financiera",
+				"formal": "Estrategia Financiera",
 				"credits": 3
-			},
-			{
-				"code": "81.03",
-				"parent": [],
-				"name": "Sistemas de Información",
-				"formal": "Sistemas de Información",
-				"credits": 3,
-				"requires": 72
 			}
 		],
-		"Bloque V Electivas Energía": [
+		"Bloque IV - Sustentabilidad y Transición Energética": [
 			{
 				"code": "10.08",
 				"parent": [],
@@ -1036,11 +647,33 @@
 				"requires": 72
 			},
 			{
+				"code": "14.40",
+				"parent": [],
+				"name": "Ingeniería y Cambio Climático",
+				"formal": "Ingeniería y Cambio Climático",
+				"credits": 1
+			},
+			{
 				"code": "14.52",
 				"parent": [],
 				"name": "Eficiencia Energética",
 				"formal": "Eficiencia Energética",
 				"credits": 1
+			},
+			{
+				"code": "14.97",
+				"parent": [],
+				"name": "Diseño Circular: Sustentabilidad e Innovación en la Cadena de Valor.",
+				"formal": "Diseño Circular: Sustentabilidad e Innovación en la Cadena de Valor.",
+				"credits": 1
+			},
+			{
+				"code": "15.13",
+				"parent": [],
+				"name": "Innovación en materiales Biobasados",
+				"formal": "Innovación en materiales Biobasados",
+				"credits": 1,
+				"requires": 72
 			},
 			{
 				"code": "15.15",
@@ -1058,69 +691,160 @@
 				"credits": 1
 			},
 			{
+				"code": "47.73",
+				"parent": [],
+				"name": "Operaciones Offshore",
+				"formal": "Operaciones Offshore",
+				"credits": 3,
+				"requires": 72
+			},
+			{
 				"code": "47.86",
 				"parent": [],
 				"name": "Transición Energética y Sustentabilidad",
 				"formal": "Transición Energética y Sustentabilidad",
 				"credits": 3,
 				"requires": 96
-			}
-		],
-		"Bloque VI Electivas Finanzas": [
-			{
-				"code": "15.64",
-				"parent": [],
-				"name": "Sistema Monetario y Financiero en Argentina",
-				"formal": "Sistema Monetario y Financiero en Argentina",
-				"credits": 3,
-				"requires": 72
 			},
 			{
-				"code": "61.30",
-				"parent": ["11.67"],
-				"name": "Econometría Aplicada",
-				"formal": "Econometría Aplicada",
-				"credits": 3,
-				"requires": 72
+				"code": "48.04",
+				"parent": ["61.28"],
+				"name": "El Gas Natural Licuado",
+				"formal": "El Gas Natural Licuado",
+				"credits": 3
 			},
 			{
-				"code": "61.50",
-				"parent": [],
-				"name": "Finanzas de la Empresa",
-				"formal": "Finanzas de la Empresa",
-				"credits": 3,
-				"requires": 72
-			},
-			{
-				"code": "61.93",
-				"parent": ["61.09"],
-				"name": "Estrategia Financiera",
-				"formal": "Estrategia Financiera",
+				"code": "48.05",
+				"parent": ["61.28"],
+				"name": "La Cadena de valor del Gas Natural",
+				"formal": "La Cadena de valor del Gas Natural",
 				"credits": 3
 			}
 		],
-		"Bloque VII Electivas  Tecnología": [
+		"Bloque V - Desarrollo Profesional, Liderazgo y Gestión": [
 			{
-				"code": "10.04",
+				"code": "10.07",
 				"parent": [],
-				"name": "Plantas Industriales",
-				"formal": "Plantas Industriales",
+				"name": "Creatividad",
+				"formal": "Creatividad",
 				"credits": 3,
 				"requires": 72
 			},
 			{
-				"code": "11.14",
-				"parent": ["11.16"],
-				"name": "Diseño de Producto",
-				"formal": "Diseño de Producto",
+				"code": "11.84",
+				"parent": [],
+				"name": "Gestión de Proyectos",
+				"formal": "Gestión de Proyectos",
 				"credits": 3,
 				"requires": 72
 			},
 			{
-				"code": "11.19",
+				"code": "14.03",
 				"parent": [],
-				"name": "Prototipado e Impresión 3D",
-				"formal": "Prototipado e Impresión 3D",
+				"name": "Gestión de la Innovación",
+				"formal": "Gestión de la Innovación",
+				"credits": 1,
+				"requires": 72
+			},
+			{
+				"code": "14.14",
+				"parent": [],
+				"name": "Introducción a la Consultoría",
+				"formal": "Introducción a la Consultoría",
+				"credits": 1
+			},
+			{
+				"code": "15.06",
+				"parent": [],
+				"name": "Storytelling aplicado a los negocios",
+				"formal": "Storytelling aplicado a los negocios",
+				"credits": 1
+			},
+			{
+				"code": "16.04",
+				"parent": [],
+				"name": "Neurociencias y Desarrollo Productivo",
+				"formal": "Neurociencias y Desarrollo Productivo",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "61.11",
+				"parent": ["61.31"],
+				"name": "Derecho Laboral y Seguridad Social en la Empresa",
+				"formal": "Derecho Laboral y Seguridad Social en la Empresa",
+				"credits": 1
+			},
+			{
+				"code": "81.51",
+				"parent": [],
+				"name": "Gestión de Empresas Familiares",
+				"formal": "Gestión de Empresas Familiares",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "94.13",
+				"parent": [],
+				"name": "Gestión de Organizaciones Sociales",
+				"formal": "Gestión de Organizaciones Sociales",
+				"credits": 6,
+				"requires": 72
+			},
+			{
+				"code": "94.19",
+				"parent": ["94.33"],
+				"name": "Comportamiento Organizacional",
+				"formal": "Comportamiento Organizacional",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "94.27",
+				"parent": [],
+				"name": "Administración de Recursos Humanos",
+				"formal": "Administración de Recursos Humanos",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "94.40",
+				"parent": [],
+				"name": "Estructura de las Organizaciones",
+				"formal": "Estructura de las Organizaciones",
+				"credits": 3
+			},
+			{
+				"code": "94.42",
+				"parent": [],
+				"name": "Comunicación Estratégica",
+				"formal": "Comunicación Estratégica",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "94.64",
+				"parent": [],
+				"name": "Prácticas Expositivas",
+				"formal": "Prácticas Expositivas",
+				"credits": 3,
+				"requires": 900
+			}
+		],
+		"Bloque VI - Transformación Digital, IA y Analytics": [
+			{
+				"code": "10.16",
+				"parent": ["92.03", "93.36"],
+				"name": "Machine Learning para Negocios",
+				"formal": "Machine Learning para Negocios",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "10.22",
+				"parent": ["10.16"],
+				"name": "Machine Learning Avanzada",
+				"formal": "Machine Learning Avanzada",
 				"credits": 3,
 				"requires": 72
 			},
@@ -1131,6 +855,344 @@
 				"formal": "Gestión de la tecnología",
 				"credits": 3,
 				"requires": 160
+			},
+			{
+				"code": "14.72",
+				"parent": [],
+				"name": "Analytics",
+				"formal": "Analytics",
+				"credits": 1,
+				"requires": 72
+			},
+			{
+				"code": "23.15",
+				"parent": ["71.20", "71.45"],
+				"name": "Realidad Virtual",
+				"formal": "Realidad Virtual",
+				"credits": 3
+			},
+			{
+				"code": "48.02",
+				"parent": [],
+				"name": "AI: Data Management Course & Digital Transformation",
+				"formal": "AI: Data Management Course & Digital Transformation",
+				"credits": 1
+			},
+			{
+				"code": "71.22",
+				"parent": [],
+				"name": "Sistemas de Inteligencia Artificial",
+				"formal": "Sistemas de Inteligencia Artificial",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "71.45",
+				"parent": ["71.20"],
+				"name": "Estructura de Datos y Programación",
+				"formal": "Estructura de Datos y Programación",
+				"credits": 6
+			},
+			{
+				"code": "71.59",
+				"parent": ["71.55"],
+				"name": "Estructura de Datos y Programación",
+				"formal": "Estructura de Datos y Programación",
+				"credits": 6
+			},
+			{
+				"code": "74.61",
+				"parent": [],
+				"name": "Current AI techniques for scientific discovery",
+				"formal": "Current AI techniques for scientific discovery",
+				"credits": 1
+			},
+			{
+				"code": "81.03",
+				"parent": [],
+				"name": "Sistemas de Información",
+				"formal": "Sistemas de Información",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "81.72",
+				"parent": [],
+				"name": "Introducción a la realidad virtual",
+				"formal": "Introducción a la realidad virtual",
+				"credits": 1,
+				"requires": 900
+			},
+			{
+				"code": "81.73",
+				"parent": [],
+				"name": "Introducción a la IOT",
+				"formal": "Introducción a la IOT",
+				"credits": 1,
+				"requires": 72
+			},
+			{
+				"code": "81.74",
+				"parent": [],
+				"name": "Introducción a la realidad aumentada",
+				"formal": "Introducción a la realidad aumentada",
+				"credits": 1,
+				"requires": 72
+			},
+			{
+				"code": "81.94",
+				"parent": [],
+				"name": "Experiencia Inmersiva de Innovación Tecnológica",
+				"formal": "Experiencia Inmersiva de Innovación Tecnológica",
+				"credits": 1
+			},
+			{
+				"code": "82.07",
+				"parent": [],
+				"name": "Blockchain (Moneda digital descentralizada)",
+				"formal": "Blockchain (Moneda digital descentralizada)",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "82.08",
+				"parent": [],
+				"name": "Cloud Computing",
+				"formal": "Cloud Computing",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "82.17",
+				"parent": ["11.67"],
+				"name": "Análisis Multivariado",
+				"formal": "Análisis Multivariado",
+				"credits": 3,
+				"requires": 96
+			},
+			{
+				"code": "82.21",
+				"parent": [],
+				"name": "Factibilidad de Proyectos Data Driven",
+				"formal": "Factibilidad de Proyectos Data Driven",
+				"credits": 3,
+				"requires": 900
+			}
+		],
+		"Bloque VII - Negocios, Mercados y Startups": [
+			{
+				"code": "10.09",
+				"parent": [],
+				"name": "Formación para Emprendedores",
+				"formal": "Formación para Emprendedores",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "11.39",
+				"parent": [],
+				"name": "Marketing",
+				"formal": "Marketing",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "15.12",
+				"parent": [],
+				"name": "Análisis Estratégico del Mercado",
+				"formal": "Análisis Estratégico del Mercado",
+				"credits": 1,
+				"requires": 72
+			},
+			{
+				"code": "81.21",
+				"parent": [],
+				"name": "Gestión de Ventas",
+				"formal": "Gestión de Ventas",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "81.53",
+				"parent": [],
+				"name": "Negocios en Internet",
+				"formal": "Negocios en Internet",
+				"credits": 3,
+				"requires": 72
+			}
+		],
+		"Bloque VIII - Complementarias": [
+			{
+				"code": "10.21",
+				"parent": ["11.67"],
+				"name": "Herramientas Avanzadas de la Calidad",
+				"formal": "Herramientas Avanzadas de la Calidad",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "13.01",
+				"parent": [],
+				"name": "Química Inorgánica",
+				"formal": "Química Inorgánica",
+				"credits": 6,
+				"requires": 900
+			},
+			{
+				"code": "14.37",
+				"parent": [],
+				"name": "Análisis de Encuestas",
+				"formal": "Análisis de Encuestas",
+				"credits": 1,
+				"requires": 72
+			},
+			{
+				"code": "14.67",
+				"parent": [],
+				"name": "Bem1105x Pricing Options with Mathematical Models",
+				"formal": "Bem1105x Pricing Options with Mathematical Models",
+				"credits": 1,
+				"requires": 72
+			},
+			{
+				"code": "14.99",
+				"parent": [],
+				"name": "Electric Cars Technology",
+				"formal": "Electric Cars Technology",
+				"credits": 1
+			},
+			{
+				"code": "15.07",
+				"parent": [],
+				"name": "Conceptos de Minería para Ing. Industriales",
+				"formal": "Conceptos de Minería para Ing. Industriales",
+				"credits": 1,
+				"requires": 72
+			},
+			{
+				"code": "15.11",
+				"parent": ["11.67"],
+				"name": "Aplicaciones avanzadas de estadística",
+				"formal": "Aplicaciones avanzadas de estadística",
+				"credits": 1
+			},
+			{
+				"code": "15.14",
+				"parent": [],
+				"name": "Proyecto I",
+				"formal": "Proyecto I",
+				"credits": 3
+			},
+			{
+				"code": "15.80",
+				"parent": [],
+				"name": "Seminario Internacional I",
+				"formal": "Seminario Internacional I",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "15.81",
+				"parent": [],
+				"name": "Seminario Internacional II",
+				"formal": "Seminario Internacional II",
+				"credits": 3,
+				"requires": 72
+			},
+			{
+				"code": "15.82",
+				"parent": [],
+				"name": "Seminario Internacional III",
+				"formal": "Seminario Internacional III",
+				"credits": 1,
+				"requires": 72
+			},
+			{
+				"code": "15.83",
+				"parent": [],
+				"name": "Seminario Internacional IV",
+				"formal": "Seminario Internacional IV",
+				"credits": 2,
+				"requires": 72
+			},
+			{
+				"code": "30.14",
+				"parent": [],
+				"name": "Mecánica de Fluidos Computacional",
+				"formal": "Mecánica de Fluidos Computacional",
+				"credits": 3,
+				"requires": 900
+			},
+			{
+				"code": "30.21",
+				"parent": [],
+				"name": "Ciclos Reales en Motores de Combustión Interna",
+				"formal": "Ciclos Reales en Motores de Combustión Interna",
+				"credits": 3,
+				"requires": 900
+			},
+			{
+				"code": "31.96",
+				"parent": [],
+				"name": "Deformación y Fractura de Materiales",
+				"formal": "Deformación y Fractura de Materiales",
+				"credits": 3,
+				"requires": 900
+			},
+			{
+				"code": "61.08",
+				"parent": [],
+				"name": "Derecho Digital",
+				"formal": "Derecho Digital",
+				"credits": 1,
+				"requires": 900
+			},
+			{
+				"code": "71.38",
+				"parent": [],
+				"name": "Programación web",
+				"formal": "Programación web",
+				"credits": 3,
+				"requires": 900
+			},
+			{
+				"code": "71.56",
+				"parent": [],
+				"name": "Programación Básica",
+				"formal": "Programación Básica",
+				"credits": 3,
+				"requires": 900
+			},
+			{
+				"code": "81.58",
+				"parent": [],
+				"name": "Service Design",
+				"formal": "Service Design",
+				"credits": 3,
+				"requires": 900
+			},
+			{
+				"code": "81.82",
+				"parent": [],
+				"name": "Growth Hacking",
+				"formal": "Growth Hacking",
+				"credits": 1,
+				"requires": 900
+			},
+			{
+				"code": "92.99",
+				"parent": [],
+				"name": "Complementos de Análisis Matemático IV",
+				"formal": "Complementos de Análisis Matemático IV",
+				"credits": 2
+			},
+			{
+				"code": "94.61",
+				"parent": [],
+				"name": "Filosofía",
+				"formal": "Filosofía",
+				"credits": 3,
+				"requires": 900
 			}
 		]
 	}
