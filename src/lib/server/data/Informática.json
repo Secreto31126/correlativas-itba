@@ -298,7 +298,8 @@
 			"name": "GPI",
 			"formal": "Gestión de Proyectos Informáticos",
 			"semester": 8,
-			"credits": 3
+			"credits": 3,
+			"requires": 140
 		},
 		{
 			"code": "72.44",
@@ -306,7 +307,8 @@
 			"name": "Cripto",
 			"formal": "Criptografía y Seguridad",
 			"semester": 8,
-			"credits": 6
+			"credits": 6,
+			"requires": 140
 		},
 		{
 			"code": "12.83",
@@ -375,7 +377,8 @@
 				"parent": [],
 				"name": "Formación para Emprendedores",
 				"formal": "Formación para Emprendedores",
-				"credits": 3
+				"credits": 3,
+				"requires": 120
 			},
 			{
 				"code": "11.36",
@@ -398,7 +401,8 @@
 				"parent": [],
 				"name": "Neuro",
 				"formal": "Neurociencias y Desarrollo Productivo",
-				"credits": 3
+				"credits": 3,
+				"requires": 120
 			},
 			{
 				"code": "16.50",
@@ -480,7 +484,8 @@
 				"parent": [],
 				"name": "AI: Data Management Course & Digital Transformation",
 				"formal": "AI: Data Management Course & Digital Transformation",
-				"credits": 1
+				"credits": 1,
+				"requires": 96
 			},
 			{
 				"code": "61.08",
@@ -1029,7 +1034,7 @@
 			},
 			{
 				"code": "73.66",
-				"parent": [],
+				"parent": ["93.43"],
 				"name": "Procesamiento de Imágenes Satelitales",
 				"formal": "Procesamiento de Imágenes Satelitales",
 				"credits": 1
@@ -1188,7 +1193,7 @@
 			},
 			{
 				"code": "82.18",
-				"parent": ["93.07"],
+				"parent": ["72.27"],
 				"name": "NLP",
 				"formal": "Procesamiento del Lenguaje Natural",
 				"credits": 3
@@ -1213,14 +1218,16 @@
 				"parent": [],
 				"name": "Comunicación Estratégica",
 				"formal": "Comunicación Estratégica",
-				"credits": 3
+				"credits": 3,
+				"requires": 120
 			},
 			{
 				"code": "94.62",
 				"parent": [],
 				"name": "Ética",
 				"formal": "Ética en los Negocios",
-				"credits": 3
+				"credits": 3,
+				"requires": 96
 			},
 			{
 				"code": "94.64",
