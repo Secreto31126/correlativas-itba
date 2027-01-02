@@ -924,7 +924,7 @@
 			},
 			{
 				"code": "46.67",
-				"parent": ["46.65"],
+				"parent": ["12.11"],
 				"name": "Ingeniería de Producción I",
 				"formal": "Ingeniería de Producción I",
 				"credits": 6
@@ -944,10 +944,31 @@
 				"credits": 3
 			},
 			{
+				"code": "47.45",
+				"parent": ["46.44"],
+				"name": "Análisis de Transientes de Caudal",
+				"formal": "Análisis de Transientes de Caudal",
+				"credits": 3
+			},
+			{
+				"code": "47.47",
+				"parent": ["46.46"],
+				"name": "Recuperación Asistida de Petróleo",
+				"formal": "Recuperación Asistida de Petróleo",
+				"credits": 6
+			},
+			{
 				"code": "47.48",
 				"parent": ["46.46"],
 				"name": "Simulación de Reservorios",
 				"formal": "Simulación de Reservorios",
+				"credits": 3
+			},
+			{
+				"code": "47.71",
+				"parent": ["46.61"],
+				"name": "Fluidos de Perforación",
+				"formal": "Fluidos de Perforación",
 				"credits": 3
 			},
 			{
