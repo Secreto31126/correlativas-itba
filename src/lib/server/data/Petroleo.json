@@ -443,6 +443,14 @@
 				"requires": 96
 			},
 			{
+				"code": "10.09",
+				"parent": [],
+				"name": "Formación para Emprendedores",
+				"formal": "Formación para Emprendedores",
+				"credits": 3,
+				"requires": 72
+			},
+			{
 				"code": "11.10",
 				"parent": [],
 				"name": "Organización de la Producción I",
@@ -557,20 +565,6 @@
 				"formal": "Negociación",
 				"credits": 1,
 				"requires": 96
-			},
-			{
-				"code": "48.04",
-				"parent": ["61.27"],
-				"name": "El Gas Natural Licuado",
-				"formal": "El Gas Natural Licuado",
-				"credits": 3
-			},
-			{
-				"code": "48.05",
-				"parent": ["61.27"],
-				"name": "La Cadena de valor del Gas Natural",
-				"formal": "La Cadena de valor del Gas Natural",
-				"credits": 3
 			},
 			{
 				"code": "61.10",
@@ -787,6 +781,35 @@
 				"parent": ["12.83"],
 				"name": "Introducción a la Producción de Litio",
 				"formal": "Introducción a la Producción de Litio",
+				"credits": 1
+			},
+			{
+				"code": "48.04",
+				"parent": ["61.27"],
+				"name": "El Gas Natural Licuado",
+				"formal": "El Gas Natural Licuado",
+				"credits": 3
+			},
+			{
+				"code": "48.05",
+				"parent": ["61.27"],
+				"name": "La Cadena de valor del Gas Natural",
+				"formal": "La Cadena de valor del Gas Natural",
+				"credits": 3
+			},
+			{
+				"code": "48.08",
+				"parent": [],
+				"name": "Evaluación y Decisiones E&P en Petróleo y Gas",
+				"formal": "Evaluación y Decisiones E&P en Petróleo y Gas",
+				"credits": 2,
+				"requires": 72
+			},
+			{
+				"code": "48.09",
+				"parent": [],
+				"name": "Transformación Digital e Inteligencia Artificial Aplicada a Oil & Gas",
+				"formal": "Transformación Digital e Inteligencia Artificial Aplicada a Oil & Gas",
 				"credits": 1
 			},
 			{
