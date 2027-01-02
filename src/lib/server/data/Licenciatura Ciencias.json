@@ -1,0 +1,404 @@
+{
+	"credits": 153,
+	"mandatories": [],
+	"optatives": {
+		"Año 1": [
+			{
+				"code": "12.67",
+				"parent": [],
+				"name": "Química General",
+				"formal": "Química General",
+				"credits": 6
+			},
+			{
+				"code": "16.55",
+				"parent": [],
+				"name": "Biología",
+				"formal": "Biología",
+				"credits": 3
+			},
+			{
+				"code": "31.08",
+				"parent": [],
+				"name": "Sistemas de Representación",
+				"formal": "Sistemas de Representación",
+				"credits": 3
+			},
+			{
+				"code": "92.01",
+				"parent": [],
+				"name": "Análisis Matemático I",
+				"formal": "Análisis Matemático I",
+				"credits": 6
+			},
+			{
+				"code": "92.02",
+				"parent": ["92.01", "93.18"],
+				"name": "Análisis Matemático II",
+				"formal": "Análisis Matemático II",
+				"credits": 6
+			},
+			{
+				"code": "93.18",
+				"parent": [],
+				"name": "Álgebra Lineal",
+				"formal": "Álgebra Lineal",
+				"credits": 6
+			},
+			{
+				"code": "93.41",
+				"parent": ["92.02"],
+				"name": "Física I",
+				"formal": "Física I",
+				"credits": 6
+			},
+			{
+				"code": "94.33",
+				"parent": [],
+				"name": "Tecnología y Sociedad",
+				"formal": "Tecnología y Sociedad",
+				"credits": 3
+			},
+			{
+				"code": "94.51",
+				"parent": [],
+				"name": "Inglés I",
+				"formal": "Inglés I"
+			}
+		],
+		"Informática General": [
+			{
+				"code": "71.20",
+				"parent": [],
+				"name": "Informática General",
+				"formal": "Informática General",
+				"credits": 3
+			},
+			{
+				"code": "71.58",
+				"parent": [],
+				"name": "Informática General",
+				"formal": "Informática General",
+				"credits": 3
+			}
+		],
+		"Introducción al desarrollo tecnológico": [
+			{
+				"code": "11.28",
+				"parent": [],
+				"name": "Sistemas Complejos",
+				"formal": "Sistemas Complejos",
+				"credits": 3
+			},
+			{
+				"code": "16.24",
+				"parent": [],
+				"name": "Ingeniería de Rehabilitación",
+				"formal": "Ingeniería de Rehabilitación",
+				"credits": 3
+			},
+			{
+				"code": "17.01",
+				"parent": [],
+				"name": "Introducción a la Ingeniería Química",
+				"formal": "Introducción a la Ingeniería Química",
+				"credits": 3
+			},
+			{
+				"code": "25.01",
+				"parent": [],
+				"name": "Fundamentos de Electrónica",
+				"formal": "Fundamentos de Electrónica",
+				"credits": 3
+			},
+			{
+				"code": "30.51",
+				"parent": [],
+				"name": "Introducción a la Ingeniería Mecánica",
+				"formal": "Introducción a la Ingeniería Mecánica",
+				"credits": 3
+			},
+			{
+				"code": "32.06",
+				"parent": [],
+				"name": "Introducción a la Ing. Naval",
+				"formal": "Introducción a la Ing. Naval",
+				"credits": 3
+			},
+			{
+				"code": "46.01",
+				"parent": [],
+				"name": "Introducción a la Ingeniería en Petróleo",
+				"formal": "Introducción a la Ingeniería en Petróleo",
+				"credits": 3
+			},
+			{
+				"code": "67.01",
+				"parent": [],
+				"name": "Tecnología de materiales",
+				"formal": "Tecnología de materiales",
+				"credits": 3
+			}
+		],
+		"Año 2": [
+			{
+				"code": "71.90",
+				"parent": [],
+				"name": "Certificaciones tecnológicas",
+				"formal": "Certificaciones tecnológicas"
+			},
+			{
+				"code": "92.03",
+				"parent": ["92.02"],
+				"name": "Análisis Matemático III",
+				"formal": "Análisis Matemático III",
+				"credits": 6
+			},
+			{
+				"code": "93.24",
+				"parent": [],
+				"name": "Probabilidad y Estadística",
+				"formal": "Probabilidad y Estadística",
+				"credits": 6
+			},
+			{
+				"code": "93.42",
+				"parent": ["92.02", "93.41"],
+				"name": "Física II",
+				"formal": "Física II",
+				"credits": 6
+			},
+			{
+				"code": "94.52",
+				"parent": ["94.51"],
+				"name": "Inglés II",
+				"formal": "Inglés II"
+			}
+		],
+		"Año 3": [
+			{
+				"code": "94.43",
+				"parent": [],
+				"name": "Metodología del Diseño",
+				"formal": "Metodología del Diseño",
+				"credits": 3,
+				"requires": 96
+			},
+			{
+				"code": "94.44",
+				"parent": ["94.43"],
+				"name": "Proyecto Interdisciplinario",
+				"formal": "Proyecto Interdisciplinario",
+				"credits": 3
+			}
+		],
+		"Métodos numéricos": [
+			{
+				"code": "93.07",
+				"parent": ["92.02"],
+				"name": "Métodos Numéricos",
+				"formal": "Métodos Numéricos",
+				"credits": 3
+			},
+			{
+				"code": "93.54",
+				"parent": ["92.02"],
+				"name": "Métodos Numéricos",
+				"formal": "Métodos Numéricos",
+				"credits": 3
+			}
+		],
+		"Año 4": [
+			{
+				"code": "61.27",
+				"parent": [],
+				"name": "Análisis de Coyuntura Económica",
+				"formal": "Análisis de Coyuntura Económica",
+				"credits": 3
+			},
+			{
+				"code": "61.31",
+				"parent": [],
+				"name": "Derecho para Ingenieros",
+				"formal": "Derecho para Ingenieros",
+				"credits": 3
+			}
+		],
+		"Electivas - Bloque General": [
+			{
+				"code": "11.15",
+				"parent": [],
+				"name": "Organización Industrial",
+				"formal": "Organización Industrial",
+				"credits": 3
+			},
+			{
+				"code": "61.16",
+				"parent": [],
+				"name": "Introducción a las Finanzas",
+				"formal": "Introducción a las Finanzas",
+				"credits": 3
+			}
+		],
+		"Electivas - Bloque de Conocimiento Ciencias Básicas": [
+			{
+				"code": "71.59",
+				"parent": [],
+				"name": "Estructura de Datos y Programación",
+				"formal": "Estructura de Datos y Programación",
+				"credits": 6
+			},
+			{
+				"code": "92.04",
+				"parent": [],
+				"name": "Análisis Matemático IV",
+				"formal": "Análisis Matemático IV",
+				"credits": 6
+			},
+			{
+				"code": "93.43",
+				"parent": [],
+				"name": "Física III",
+				"formal": "Física III",
+				"credits": 6
+			},
+			{
+				"code": "93.61",
+				"parent": [],
+				"name": "Física IV",
+				"formal": "Física IV",
+				"credits": 4
+			}
+		],
+		"Electivas - Bloque de Conocimiento Tecnologías Aplicadas": [
+			{
+				"code": "12.83",
+				"parent": [],
+				"name": "Seguridad Ocupacional y Ambiental",
+				"formal": "Seguridad Ocupacional y Ambiental",
+				"credits": 3
+			},
+			{
+				"code": "23.16",
+				"parent": [],
+				"name": "Sistemas de Control",
+				"formal": "Sistemas de Control",
+				"credits": 3
+			},
+			{
+				"code": "23.18",
+				"parent": [],
+				"name": "Electrónica e Instrumentación",
+				"formal": "Electrónica e Instrumentación",
+				"credits": 6
+			},
+			{
+				"code": "30.23",
+				"parent": [],
+				"name": "Mantenimiento Industrial",
+				"formal": "Mantenimiento Industrial",
+				"credits": 3
+			},
+			{
+				"code": "30.45",
+				"parent": [],
+				"name": "Diseño Mecánico IV",
+				"formal": "Diseño Mecánico IV",
+				"credits": 6
+			},
+			{
+				"code": "30.46",
+				"parent": [],
+				"name": "Laboratorio de Diseño Mecánico",
+				"formal": "Laboratorio de Diseño Mecánico",
+				"credits": 3
+			},
+			{
+				"code": "30.47",
+				"parent": [],
+				"name": "Termofluidos I",
+				"formal": "Termofluidos I",
+				"credits": 6
+			},
+			{
+				"code": "30.49",
+				"parent": [],
+				"name": "Máquinas Térmicas e Hidráulicas",
+				"formal": "Máquinas Térmicas e Hidráulicas",
+				"credits": 6
+			},
+			{
+				"code": "31.68",
+				"parent": [],
+				"name": "Instalaciones Industriales",
+				"formal": "Instalaciones Industriales",
+				"credits": 6
+			}
+		],
+		"Electivas - Bloque de Conocimiento Tecnologías Básicas": [
+			{
+				"code": "21.08",
+				"parent": [],
+				"name": "Electrotecnia",
+				"formal": "Electrotecnia",
+				"credits": 6
+			},
+			{
+				"code": "30.25",
+				"parent": [],
+				"name": "Ciencia de Materiales II",
+				"formal": "Ciencia de Materiales II",
+				"credits": 3
+			},
+			{
+				"code": "30.26",
+				"parent": [],
+				"name": "Ciencia de Materiales I",
+				"formal": "Ciencia de Materiales I",
+				"credits": 6
+			},
+			{
+				"code": "30.41",
+				"parent": [],
+				"name": "Diseño Mecánico I",
+				"formal": "Diseño Mecánico I",
+				"credits": 6
+			},
+			{
+				"code": "30.42",
+				"parent": [],
+				"name": "Diseño Mecánico II",
+				"formal": "Diseño Mecánico II",
+				"credits": 6
+			},
+			{
+				"code": "30.43",
+				"parent": [],
+				"name": "Diseño Mecánico III A",
+				"formal": "Diseño Mecánico III A",
+				"credits": 4
+			},
+			{
+				"code": "30.44",
+				"parent": [],
+				"name": "Diseño Mecánico III B",
+				"formal": "Diseño Mecánico III B",
+				"credits": 4
+			},
+			{
+				"code": "30.48",
+				"parent": [],
+				"name": "Termofluidos II",
+				"formal": "Termofluidos II",
+				"credits": 3
+			},
+			{
+				"code": "31.21",
+				"parent": [],
+				"name": "Termodinámica",
+				"formal": "Termodinámica",
+				"credits": 6
+			}
+		]
+	}
+}
