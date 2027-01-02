@@ -163,11 +163,11 @@
 		"cute": "comportamiento"
 	},
 	{
-                "plan": "LCA26",
-                "name": "Licenciatura en Ciencias Aplicadas",
-                "file": "Licenciatura Ciencias.json",
-                "cute": "aplicadas"
-        },
+		"plan": "LCA26",
+		"name": "Licenciatura en Ciencias Aplicadas",
+		"file": "Licenciatura Ciencias.json",
+		"cute": "aplicadas"
+	},
 	{
 		"plan": "L20",
 		"name": "Licenciatura en Negocios",
