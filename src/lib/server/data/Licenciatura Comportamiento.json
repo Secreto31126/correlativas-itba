@@ -89,10 +89,10 @@
 			"credits": 3
 		},
 		{
-			"code": "94.51",
+			"code": "94.90",
 			"parent": [],
-			"name": "Inglés I",
-			"formal": "Inglés I",
+			"name": "Inglés I (analista)",
+			"formal": "Inglés I (analista)",
 			"semester": 2
 		},
 		{
@@ -160,19 +160,19 @@
 			"credits": 6
 		},
 		{
-			"code": "94.52",
-			"parent": ["94.51"],
-			"name": "Inglés II",
-			"formal": "Inglés II",
-			"semester": 4
-		},
-		{
 			"code": "94.66",
 			"parent": ["11.67"],
 			"name": "Metodología de la Investigación en Ciencias del comportamiento",
 			"formal": "Metodología de la Investigación en Ciencias del comportamiento",
 			"semester": 4,
 			"credits": 6
+		},
+		{
+			"code": "94.91",
+			"parent": ["94.90"],
+			"name": "Inglés II (licenciado)",
+			"formal": "Inglés II (licenciado)",
+			"semester": 4
 		},
 		{
 			"code": "19.08",
